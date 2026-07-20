@@ -4,7 +4,7 @@
 https://rt-vlg-nn-htlive.cdn.ngenix.net/hls/CH_R05_KAMINTV/variant.m3u8
 
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://static10.tgstat.ru/channels/_0/c5/c5d4392f3362c41844450fddcf07931f.jpg", ОБНОВЛЕНИЕ: март.2026г
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://static10.tgstat.ru/channels/_0/c5/c5d4392f3362c41844450fddcf07931f.jpg", ОБНОВЛЕНИЕ: июль.2026г
 https://rt-vlg-nn-htlive.cdn.ngenix.net/hls/CH_R05_KAMINTV/variant.m3u8
 
 
@@ -301,8 +301,8 @@ http://zabava-htlive.cdn.ngenix.net/hls/CH_U_4/variant.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 http://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R02_OTT_OTV_URAL_EKT/variant.m3u8
 
-#EXTINF:-1 tvg-id="4kanal-piatnica" group-title="Региональные",4 канал
-http://a0925677.xsph.ru/hls/zabava/region/EKT/CH_4CHANNEL.m3u8
+#EXTINF:-1 group-title="Региональные",4 канал
+http://dmi3y-tv.online/hls/zabava/region/EKT/CH_4CHANNEL.m3u8
 
 #EXTINF:-1 tvg-id="otr-pl4" catchup="append" tvg-logo="https://i.ibb.co/Dfjs39q/OTR-logo.jpg" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Региональные",ОТР (Екатеринбург)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
@@ -374,74 +374,79 @@ http://rt-sth-krdar-htlive.cdn.ngenix.net/hls/CH_R04_OTT_STH_KRDAR_KUBAN24-T/var
 
 
 
-#EXTINF:-1 tvg-id="rbk" group-title="Новости", РБК HD
+#EXTINF:-1 tvg-id="rbk" group-title="Информационные", РБК HD
 http://online.video.rbc.ru/online/rbctv_1080p/index.m3u8
 
-#EXTINF:-1 tvg-id="ldpr-tv" tvg-logo="https://iptvx.one/picons/ldpr-tv.png" group-title="Новости", ЛДПР ТВ
+#EXTINF:-1 tvg-id="ldpr-tv" tvg-logo="https://iptvx.one/picons/ldpr-tv.png" group-title="Информационные", ЛДПР ТВ
 http://46.46.143.222:1935/live/mp4:ldpr.stream/playlist.m3u8
 
-#EXTINF:-1 tvg-id="solovjinypomiot" group-title="Новости", Соловьев.Live HD
-http://player.smotrim.ru/iframe/stream/live_id/985d5c7b-9727-4942-a4ba-a6e852caf0c1.m3u8
 
-#EXTINF:-1 tvg-id="no_epg_news" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/TASS_Logo_(Cyrillic)_2017.svg/1200px-TASS_Logo_(Cyrillic)_2017.svg.png" group-title="Новости", ТАСС
+#EXTINF:-1 group-title="Информационные",Соловьев Live
+http://dmi3y-tv.online/hls/smotrim/CH_SOLOVIEVLIVE.m3u8
+
+#EXTINF:-1 group-title="Информационные",Соловьев Live HD
+http://dmi3y-tv.online/hls/smotrim/CH_SOLOVIEVLIVEHD.m3u8
+
+
+#EXTINF:-1 tvg-id="no_epg_news" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/TASS_Logo_(Cyrillic)_2017.svg/1200px-TASS_Logo_(Cyrillic)_2017.svg.png" group-title="Информационные", ТАСС
 https://tass-hls.servicecdn.ru/httpstreamer/tass-loop-main.stream/playlist.m3u8
 
-#EXTINF:-1 tvg-id="rzhd-tv" group-title="Новости",РЖД HD
+#EXTINF:-1 tvg-id="rzhd-tv" group-title="Информационные",РЖД HD
 http://hls.tva.cdnvideo.ru/tva/tvahd.sdp/playlist.m3u8
 
-#EXTINF:-1 tvg-id="mir-24" group-title="Новости", Мир 24
+#EXTINF:-1 tvg-id="mir-24" group-title="Информационные", Мир 24
 http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
 
 
-#EXTINF:-1 tvg-id="krik-tv" tvg-logo="https://iptvx.one/picons/krik-tv.png" group-title="Новости",Крик-ТВ
+#EXTINF:-1 tvg-id="krik-tv" tvg-logo="https://iptvx.one/picons/krik-tv.png" group-title="Информационные",Крик-ТВ
 http://hls-rictv.cdnvideo.ru/rictv/rictv-srt-stream/playlist.m3u8
 
-#EXTINF:-1 catchup="append" tvg-logo="https://getsiptv.ru/img/ch_icons/rossiya_24.png" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Новости",Россия 24
+#EXTINF:-1 catchup="append" tvg-logo="https://getsiptv.ru/img/ch_icons/rossiya_24.png" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Информационные",Россия 24
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 http://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA24/variant.m3u8
 
-#EXTINF:-1 tvg-id="krym24" group-title="Новости", Крым 24
+#EXTINF:-1 tvg-id="krym24" group-title="Информационные", Крым 24
 http://live24.1tvcrimea.ru/switcher.m3u8
 
-#EXTINF:-1 tvg-id="legendarny24" group-title="Новости", Легендарный 24 HD
+#EXTINF:-1 tvg-id="legendarny24" group-title="Информационные", Легендарный 24 HD
 https://sevas.1tvcrimea.ru/legendarniy24.m3u8
 
 
-#EXTINF:-1 tvg-id="ОСН" group-title="Новости", OCH
+#EXTINF:-1 tvg-id="ОСН" group-title="Информационные", OCH
 http://osnmedia.servicecdn.ru/streams/17603_88089/playlist.m3u8
 
-#EXTINF:-1 group-title="Новости",Беларусь 24
+#EXTINF:-1 group-title="Информационные",Беларусь 24
 https://edge50.dc.beltelecom.by/ngtrk/smil:belarus24.smil/chunklist_b5160000_sleng.m3u8
 
-#EXTINF:-1 tvg-id="ont-by" tvg-logo="http://i120.fastpic.org/big/2022/1030/82/98a51aa644e4a988a369cd1c3bc9e882.png" group-title="Новости", ОНТ Беларусь
+#EXTINF:-1 tvg-id="ont-by" tvg-logo="http://i120.fastpic.org/big/2022/1030/82/98a51aa644e4a988a369cd1c3bc9e882.png" group-title="Информационные", ОНТ Беларусь
 https://edge50.dc.beltelecom.by/ont/ont/chunklist_b5160000_sleng.m3u8
 
-#EXTINF:-1 tvg-id="euronews" group-title="Новости", EuroNews
+#EXTINF:-1 tvg-id="euronews" group-title="Информационные", EuroNews
 http://299628297078.cdn-eag.com:80/6smkto4a4e/rtwev2gfqd/1282455
 
-#EXTINF:-1 tvg-id="deutsche-welle-ru" group-title="Новости", DW Russia
+#EXTINF:-1 tvg-id="deutsche-welle-ru" group-title="Информационные", DW Russia
 https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/index.m3u8
 
-#EXTINF:-1 tvg-id="deutsche-welle-eu" group-title="Новости", DW Europe
+#EXTINF:-1 tvg-id="deutsche-welle-eu" group-title="Информационные", DW Europe
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
 
-#EXTINF:-1 tvg-id="cnn" group-title="Новости", CNN
+#EXTINF:-1 tvg-id="cnn" group-title="Информационные", CNN
 https://ds2c506obo7m8.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-7zjq3tdqasbg8/index.m3u8?ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.consent=%7BTC_STRING%7D&ads.ssai_vendor=SSSLIVE
 
-#EXTINF:-1 tvg-id="bbc" group-title="Новости", BBC World News
+#EXTINF:-1 tvg-id="bbc" group-title="Информационные", BBC World News
 https://d1kvlt93j1bc49.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-6vpx7bvwjm7ao/v1/amcnetworks_bbcnews_1/samsungheadend_us/latest/main/hls/playlist.m3u8?ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.us_privacy=1YNY&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.ssai_vendor=SSSLIVE
 
-#EXTINF:-1 tvg-id="Fox News" tvg-logo="http://i115.fastpic.org/big/2021/0923/28/6c6a6cae8faf56699e1b067d6bc24a28.png" group-title="Новости", FOX NEWS CHANNEL FHD
+#EXTINF:-1 tvg-id="Fox News" tvg-logo="http://i115.fastpic.org/big/2021/0923/28/6c6a6cae8faf56699e1b067d6bc24a28.png" group-title="Информационные", FOX NEWS CHANNEL FHD
 http://247preview.foxnews.com/hls/live/2020027/fncv3preview/primary.m3u8
 
-#EXTINF:-1 tvg-id="al-jazeera-int" group-title="Новости", Al Jazeera
+#EXTINF:-1 tvg-id="al-jazeera-int" group-title="Информационные", Al Jazeera
 http://m3u8.ott.blue/watch/92/video.m3u8?geo=auto&token=94450098895765784220366841698509
 
 
-#EXTINF:-1 tvg-id="360-news" group-title="Новости", 360 Новости
+#EXTINF:-1 tvg-id="360-news" group-title="Информационные", 360 Новости
 http://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/tracks-v5a1/mono.m3u8
 
-#EXTINF:-1 group-title="Новости",Известия HD
+#EXTINF:-1 group-title="Информационные",Известия HD
 http://hls-igi.cdnvideo.ru/igi/igi_hq/playlist.m3u8
 
 
@@ -867,9 +872,12 @@ http://190.11.225.124:5000/live/playboy_hd/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Wink
 http://88.212.7.11/live/test_desire_hd_hevc/playlist.m3u8
 
-#EXTINF:-1 tvg-id="brazzers-tv-europe" group-title="Взрослые [18+]", Brazzers TV Europe
+#EXTINF:-1 tvg-id="brazzers-tv-europe" group-title="Взрослые [18+]", Brazzers TV Europe HD
 #EXTVLCOPT:http-user-agent=SmartTV
 http://88.212.7.11/live/test_brazzers_hd_hevc/playlist.m3u8
+
+#EXTINF:-1 group-title="Взрослые [18+]" audio-track="rus", Brazzers TV Europe
+http://45.145.32.13:20440/brazzers/index.m3u8?token=test
 
 #EXTINF:-1 tvg-id="dorcel" group-title="Взрослые [18+]", Dorcel TV HD
 #EXTVLCOPT:http-user-agent=SmartTV
@@ -890,6 +898,12 @@ http://88.212.7.11/live/test_erox_hd_hevc/playlist.m3u8
 #EXTINF:-1 group-title="Взрослые [18+]", Extasy TV
 #EXTVLCOPT:http-user-agent=SmartTV
 http://88.212.7.11/live/test_extasy_hd_hevc/playlist.m3u8
+
+#EXTINF:-1 group-title="Взрослые [18+]" audio-track="rus", Penthouse Gold HD
+http://185.98.209.11:81/penthouse1/index.m3u8?token=test
+
+#EXTINF:-1 group-title="Взрослые [18+]" audio-track="rus", Penthouse Reality TV HD
+http://185.98.209.11:81/penthouse2/index.m3u8?token=test
 
 #EXTINF:-1 tvg-id="babes-tv" group-title="Взрослые [18+]",Babes TV
 #EXTVLCOPT:http-user-agent=SmartTV
