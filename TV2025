@@ -4,16 +4,15 @@
 https://rt-vlg-nn-htlive.cdn.ngenix.net/hls/CH_R05_KAMINTV/variant.m3u8
 
 
-#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://static10.tgstat.ru/channels/_0/c5/c5d4392f3362c41844450fddcf07931f.jpg", ОБНОВЛЕНИЕ: июль.2026г
+#EXTINF:-1 tvg-id="no_epg" tvg-logo="https://static10.tgstat.ru/channels/_0/c5/c5d4392f3362c41844450fddcf07931f.jpg", ОБНОВЛЕНИЕ: дек.2026г
 https://rt-vlg-nn-htlive.cdn.ngenix.net/hls/CH_R05_KAMINTV/variant.m3u8
 
 
-#EXTINF:-1 tvg-id="pervy" tvg-logo="https://iptvx.one/picons/pervy.png" group-title="Общественные HD",1 канал HD
-https://edge1.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd
+#EXTINF:-1 catchup-days="3" timeshift="3" tvg-id="pervy" tvg-logo="https://img.caribo.net/picons/ru/pervyj-hd.png" group-title="Общественные HD" group-logo="https://img.caribo.net/picons/groups/5.png",Первый HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/pervyHD/video.m3u8
 
-#EXTINF:-1 tvg-id="rossia1" tvg-logo="https://iptvx.one/picons/rossia1.png" group-title="Общественные HD",Россия 1 HD
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/0/russia1-hd/index.m3u8
-
+#EXTINF:-1 catchup-days="3" timeshift="3" tvg-id="rossia1" tvg-logo="https://img.caribo.net/picons/ru/rossia-hd.png" group-title="Общественные HD" group-logo="https://img.caribo.net/picons/groups/5.png",Россия 1 HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/rossia1HD/video.m3u8
 
 
 #EXTINF:-1 tvg-id="ntv" tvg-logo="https://iptvx.one/picons/ntv.png" group-title="Общественные HD",НТВ HD
@@ -32,16 +31,7 @@ http://rt-doc.rttv.com/dvr/rtdru/rtdru1080.m3u8
 #EXTINF:-1 tvg-id="tv-brics" tvg-logo="https://iptvx.one/picons/tv-brics.png" group-title="Общественные HD",TV BRICS HD
 #EXTVLCOPT:http-user-agent=Dalvik/2.1.0
 http://brics.bonus-tv.ru/cdn/brics/russian/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="belarus1" tvg-logo="https://iptvx.one/picons/belarus1hd.png" group-title="Общественные HD",Беларусь 1 HD
-https://edge55.dc.beltelecom.by/ngtrk/_definst_/smil:belarus1.smil/chunklist_w_b1460000_sleng.m3u8
 
-#EXTINF:-1 tvg-id="stv-by" tvg-logo="https://iptvx.one/picons/stv-by.png" group-title="Общественные HD",CTV.BY HD
-http://ctv.dc.beltelecom.by/ctv/ctv.stream/playlist.m3u8
-
-
-
-#EXTINF:-1 tvg-id="rtr-planeta-eu" tvg-logo="https://epg.iptvx.one/picons/rtr-planeta.png" group-title="Общественные HD", РТР-Планета Европа
-http://player.smotrim.ru/iframe/stream/live_id/d7fef212-df66-485d-9952-7eab82d7d51b.m3u8
 
 #EXTINF:-1 tvg-id="pervy-info-by" group-title="Общественные HD", Первый информационный Беларусь
 https://edge50.dc.beltelecom.by/ngtrk/smil:informacionnyy.smil/chunklist_b5160000_sleng.m3u8
@@ -70,69 +60,69 @@ http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
 
 
 
-#EXTINF:-1 tvg-id="pervy" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные",Первый канал
+#EXTINF:-1 tvg-id="pervy" tvg-logo="https://m-files.cdnvideo.ru/lpfile/5/5/1/55129d9e495741d82aaef4b6db89a9c3.gif" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные (Мск)",Первый канал
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 http://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD/variant.m3u8
 
-#EXTINF:-1 tvg-id="rossia1" tvg-logo="http://epg.one/img2/711.png" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные", Россия 1
+#EXTINF:-1 tvg-id="rossia1" tvg-logo="http://epg.one/img2/711.png" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные (Мск)", Россия 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 http://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA1/variant.m3u8
 
 
 
-#EXTINF:-1 tvg-id="ntv" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные",НТВ
+#EXTINF:-1 tvg-id="ntv" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные (Мск)",НТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 http://zabava-htlive.cdn.ngenix.net/hls/CH_NTV/variant.m3u8
 
 
 
-#EXTINF:-1 tvg-id="rentv" catchup="append" tvg-logo="http://epg.one/img2/18.png" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные",РЕН ТВ
+#EXTINF:-1 tvg-id="rentv" catchup="append" tvg-logo="http://epg.one/img2/18.png" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные (Мск)",РЕН ТВ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 http://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV/variant.m3u8
 
-#EXTINF:-1 tvg-id="mir" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные",Мир
+#EXTINF:-1 tvg-id="mir" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные (Мск)",Мир
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 http://zabava-htlive.cdn.ngenix.net/hls/CH_MIR/variant.m3u8
 
-#EXTINF:-1 tvg-id="tvcentr" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные",ТВ Центр
+#EXTINF:-1 tvg-id="tvcentr" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные (Мск)",ТВ Центр
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 http://zabava-htlive.cdn.ngenix.net/hls/CH_TVC/variant.m3u8
 
-#EXTINF:-1 tvg-id="5kanal-ru" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные", Пятый канал
+#EXTINF:-1 tvg-id="5kanal-ru" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные (Мск)", Пятый канал
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 http://zabava-htlive.cdn.ngenix.net/hls/CH_5TV/variant.m3u8
 
-#EXTINF:-1 catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-id="piatnica" tvg-logo="http://epg.one/img2/1003.png" group-title="Федеральные",Пятница!
+#EXTINF:-1 catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" tvg-id="piatnica" tvg-logo="http://epg.one/img2/1003.png" group-title="Федеральные (Мск)",Пятница!
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 http://zabava-htlive.cdn.ngenix.net/hls/CH_PYATNIZZA/variant.m3u8
 
-#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные",СТС
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные (Мск)",СТС
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 http://zabava-htlive.cdn.ngenix.net/hls/CH_STS/variant.m3u8
 
-#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные",ТНТ
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные (Мск)",ТНТ
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 http://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8
 
 
-#EXTINF:-1 tvg-id="domashny" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные",Домашний
+#EXTINF:-1 tvg-id="domashny" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные (Мск)",Домашний
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 http://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNIY/variant.m3u8
 
-#EXTINF:-1 tvg-id="kultura" catchup="append" tvg-logo="https://getsiptv.ru/img/ch_icons/rossiya_kultura.png" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные", Россия К
+#EXTINF:-1 tvg-id="kultura" catchup="append" tvg-logo="https://getsiptv.ru/img/ch_icons/rossiya_kultura.png" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные (Мск)", Россия К
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 http://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK/variant.m3u8
 
-#EXTINF:-1 tvg-id="zvezda" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные",Звезда
+#EXTINF:-1 tvg-id="zvezda" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные (Мск)",Звезда
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 http://zabava-htlive.cdn.ngenix.net/hls/CH_ZVEZDA/variant.m3u8
 
 
-#EXTINF:-1 tvg-logo="https://iptvx.one/picons/krasnaya-linia.png" tvg-id="krasnaya-linia" group-title="Федеральные",Красная линия
+#EXTINF:-1 tvg-logo="https://iptvx.one/picons/krasnaya-linia.png" tvg-id="krasnaya-linia" group-title="Федеральные (Мск)",Красная линия
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 http://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8
 
-#EXTINF:-1 tvg-id="otr" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные",ОТР
+#EXTINF:-1 tvg-id="otr" catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные (Мск)",ОТР
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 http://zabava-htlive.cdn.ngenix.net/hls/CH_OTR/variant.m3u8
 
@@ -143,14 +133,6 @@ http://zabava-htlive.cdn.ngenix.net/hls/CH_ZVEZDA_2/variant.m3u8
 #EXTINF:-1 catchup="append" tvg-logo="http://kusa.k-itv.ru/wp-content/uploads/2016/08/zvezda_telekanal2.jpeg" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные (+)",Звезда (+4)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 http://zabava-htlive.cdn.ngenix.net/hls/CH_ZVEZDA_4/variant.m3u8
-
-#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные (+)",Мир (+2)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
-http://zabava-htlive.cdn.ngenix.net/hls/CH_MIR_2/variant.m3u8
-#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные (+)",Мир (+4)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
-http://zabava-htlive.cdn.ngenix.net/hls/CH_MIR_4/variant.m3u8
-
 
 #EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные (+)",НТВ (+2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
@@ -173,27 +155,6 @@ http://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD_4/variant.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 http://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD_5/variant.m3u8
 
-#EXTINF:-1 catchup="append" tvg-id="piatnica" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные (+)",Пятница (+2)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
-http://zabava-htlive.cdn.ngenix.net/hls/CH_PYATNIZZA/variant.m3u8
-#EXTINF:-1 catchup="append" tvg-id="piatnica" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные (+)",Пятница (+4)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
-http://zabava-htlive.cdn.ngenix.net/hls/CH_PYATNIZZA_4/variant.m3u8
-
-#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные (+)",Пятый канал +2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
-http://zabava-htlive.cdn.ngenix.net/hls/CH_5TV_2/variant.m3u8
-#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные (+)",Пятый канал +4
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
-http://zabava-htlive.cdn.ngenix.net/hls/CH_5TV_4/variant.m3u8
-
-#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные (+)",Рен ТВ (+2)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
-http://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV_2/variant.m3u8
-
-#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные (+)",Рен ТВ (+4)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
-http://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV_4/variant.m3u8
 
 
 #EXTINF:-1 catchup="append" tvg-logo="https://getsiptv.ru/img/ch_icons/rossiya_1.png" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные (+)",Россия 1 (+2)
@@ -213,6 +174,38 @@ http://vgtrkregion-reg.cdnvideo.ru/vgtrk/4/russia1-hd/index.m3u8
 
 #EXTINF:-1 group-title="Федеральные (+)",Россия 1 HD (+5)
 http://vgtrkregion-reg.cdnvideo.ru/vgtrk/5/russia1-hd/index.m3u8
+
+
+
+#EXTINF:-1 catchup="append" tvg-id="piatnica" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные (+)",Пятница (+2)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
+http://zabava-htlive.cdn.ngenix.net/hls/CH_PYATNIZZA/variant.m3u8
+#EXTINF:-1 catchup="append" tvg-id="piatnica" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные (+)",Пятница +4
+#EXTVLCOPT:http-user-agent=SmartTV
+http://zabava-htlive.cdn.ngenix.net/hls/CH_PYATNIZZA_4/variant.m3u8
+
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные (+)",Пятый канал (+2)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
+http://zabava-htlive.cdn.ngenix.net/hls/CH_5TV_2/variant.m3u8
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные (+)",Пятый канал (+4)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
+http://zabava-htlive.cdn.ngenix.net/hls/CH_5TV_4/variant.m3u8
+
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные (+)",Рен ТВ (+2)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
+http://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV_2/variant.m3u8
+
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные (+)",Рен ТВ (+4)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
+http://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV_4/variant.m3u8
+
+
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные (+)",Мир (+2)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
+http://zabava-htlive.cdn.ngenix.net/hls/CH_MIR_2/variant.m3u8
+#EXTINF:-1 catchup="append" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные (+)",Мир (+4)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
+http://zabava-htlive.cdn.ngenix.net/hls/CH_MIR_4/variant.m3u8
 
 
 #EXTINF:-1 catchup="append" tvg-logo="https://getsiptv.ru/img/ch_icons/rossiya_kultura.png" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные (+)",Россия К (+2)
@@ -245,11 +238,11 @@ http://zabava-htlive.cdn.ngenix.net/hls/CH_TV3_2/variant.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 http://zabava-htlive.cdn.ngenix.net/hls/CH_TV3_4/variant.m3u8
 
-#EXTINF:-1 catchup="append" tvg-logo="https://iptvx.one/picons/tvcentr-pl2.png" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные (+)",ТВ Центр +2
+#EXTINF:-1 catchup="append" tvg-logo="https://iptvx.one/picons/tvcentr-pl2.png" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные (+)",ТВ Центр (+2)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 http://zabava-htlive.cdn.ngenix.net/hls/CH_TVC_2/variant.m3u8
 
-#EXTINF:-1 catchup="append" tvg-logo="https://iptvx.one/picons/tvcentr-pl4.png" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные (+)",ТВ Центр +4
+#EXTINF:-1 catchup="append" tvg-logo="https://iptvx.one/picons/tvcentr-pl4.png" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Федеральные (+)",ТВ Центр (+4)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 http://zabava-htlive.cdn.ngenix.net/hls/CH_TVC_4/variant.m3u8
 
@@ -301,7 +294,7 @@ http://zabava-htlive.cdn.ngenix.net/hls/CH_U_4/variant.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
 http://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R02_OTT_OTV_URAL_EKT/variant.m3u8
 
-#EXTINF:-1 group-title="Региональные",4 канал
+#EXTINF:-1 tvg-id="4kanal-piatnica" group-title="Региональные",4 канал
 http://dmi3y-tv.online/hls/zabava/region/EKT/CH_4CHANNEL.m3u8
 
 #EXTINF:-1 tvg-id="otr-pl4" catchup="append" tvg-logo="https://i.ibb.co/Dfjs39q/OTR-logo.jpg" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Региональные",ОТР (Екатеринбург)
@@ -381,14 +374,23 @@ http://online.video.rbc.ru/online/rbctv_1080p/index.m3u8
 http://46.46.143.222:1935/live/mp4:ldpr.stream/playlist.m3u8
 
 
-#EXTINF:-1 group-title="Информационные",Соловьев Live
+#EXTINF:-1 tvg-id="solovjinypomiot" group-title="Информационные",Соловьев Live
 http://dmi3y-tv.online/hls/smotrim/CH_SOLOVIEVLIVE.m3u8
 
-#EXTINF:-1 group-title="Информационные",Соловьев Live HD
+#EXTINF:-1 group-title="Информационные",Соловьев.Live HD
 http://dmi3y-tv.online/hls/smotrim/CH_SOLOVIEVLIVEHD.m3u8
 
 
-#EXTINF:-1 tvg-id="no_epg_news" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/TASS_Logo_(Cyrillic)_2017.svg/1200px-TASS_Logo_(Cyrillic)_2017.svg.png" group-title="Информационные", ТАСС
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="dozhd" tvg-logo="https://img.caribo.net/picons/ru/dozhd.png" group-title="Информационные", Дождь
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/dozd/video.m3u8
+
+#EXTINF:-1 tvg-id="solovjinypomiot" catchup-days="1" timeshift="1" group-title="Информационные" ,Соловьёв Live
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/solovev_live/video.m3u8
+
+
+
+#EXTINF:-1 tvg-id="no_epg_news" tvg-logo="https://i.oneme.ru/i?r=BTFjO43w8Yr1OSJ4tcurq5Hi4WyScMP6CUkLRF3otH47h_y4ePJqkr65xxKnGpLOYvo"
+ group-title="Информационные", ТАСС
 https://tass-hls.servicecdn.ru/httpstreamer/tass-loop-main.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="rzhd-tv" group-title="Информационные",РЖД HD
@@ -402,7 +404,7 @@ http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
 http://hls-rictv.cdnvideo.ru/rictv/rictv-srt-stream/playlist.m3u8
 
 #EXTINF:-1 catchup="append" tvg-logo="https://getsiptv.ru/img/ch_icons/rossiya_24.png" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Информационные",Россия 24
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) 
 http://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA24/variant.m3u8
 
 #EXTINF:-1 tvg-id="krym24" group-title="Информационные", Крым 24
@@ -421,8 +423,9 @@ https://edge50.dc.beltelecom.by/ngtrk/smil:belarus24.smil/chunklist_b5160000_sle
 #EXTINF:-1 tvg-id="ont-by" tvg-logo="http://i120.fastpic.org/big/2022/1030/82/98a51aa644e4a988a369cd1c3bc9e882.png" group-title="Информационные", ОНТ Беларусь
 https://edge50.dc.beltelecom.by/ont/ont/chunklist_b5160000_sleng.m3u8
 
-#EXTINF:-1 tvg-id="euronews" group-title="Информационные", EuroNews
-http://299628297078.cdn-eag.com:80/6smkto4a4e/rtwev2gfqd/1282455
+
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="euronews" tvg-logo="https://img.caribo.net/picons/ru/euronews.ru.png" group-title="Информационные" group-logo="https://img.caribo.net/picons/groups/9.png",Euronews
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/euronews/video.m3u8
 
 #EXTINF:-1 tvg-id="deutsche-welle-ru" group-title="Информационные", DW Russia
 https://dwamdstream110.akamaized.net/hls/live/2017971/dwstream110/index.m3u8
@@ -452,35 +455,93 @@ http://hls-igi.cdnvideo.ru/igi/igi_hq/playlist.m3u8
 
 
 
-#EXTINF:-1 tvg-id="extreme-sports" tvg-logo="https://iptvx.one/picons/extreme-sports.png" group-title="Спортивные",Extreme Sports
-http://45.11.139.43:8555/extsport/index.m3u8
 
 #EXTINF:-1 tvg-id="eurosport1" group-title="Спортивные", Eurosport 1 HD
 http://178.134.1.158:8081/eurosport/index.m3u8
 
+
 #EXTINF:-1 tvg-id="match-tv" catchup="append" tvg-logo="https://iptvx.one/picons/match-tv.png" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Спортивные",Матч! ТВ
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
+#EXTVLCOPT:http-user-agent=SmartTV
 http://zabava-htlive.cdn.ngenix.net/hls/CH_MATCHTV/variant.m3u8
+#EXTINF:-1 catchup-days="4" timeshift="4" tvg-id="match-tv" tvg-logo="https://img.caribo.net/picons/ru/match.png" 
+group-title="Спортивные" group-logo="https://img.caribo.net/picons/groups/4.png",Матч! HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/match-tvhd/video.m3u8
 
-#EXTINF:-1tvg-id="match-arena" group-title="Спортивные", Матч! Арена
-http://87.120.142.11:18000/Match!Arena
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="match-arena" tvg-logo="https://img.caribo.net/picons/ru/match-arena.png" group-title="Спортивные" group-logo="https://img.caribo.net/picons/groups/4.png",Матч! Арена HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/match-arenahd/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="match-arena" tvg-logo="https://img.caribo.net/picons/ru/match-arena.png" group-title="Спортивные" group-logo="https://img.caribo.net/picons/groups/4.png",Матч! Арена
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/match-arena/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="match-igra" tvg-logo="https://img.caribo.net/picons/ru/match-igra.png" group-title="Спортивные" group-logo="https://img.caribo.net/picons/groups/4.png",Матч! Игра HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/match-igrahd/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="match-igra" tvg-logo="https://img.caribo.net/picons/ru/match-igra.png" group-title="Спортивные" group-logo="https://img.caribo.net/picons/groups/4.png",Матч! Игра
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/match-igra/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="match-nash-sport" tvg-logo="https://img.caribo.net/picons/upl/match-strana-hd.png" group-title="Спортивные" group-logo="https://img.caribo.net/picons/groups/4.png",Матч! Страна HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/match-strana-hd/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="match-nash-sport" tvg-logo="https://img.caribo.net/picons/ru/match-strana.png" group-title="Спортивные" group-logo="https://img.caribo.net/picons/groups/4.png",Матч! Страна
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/match-nash-sport/video.m3u8
 
-#EXTINF:-1 group-title="Спортивные",Конный мир
-http://cdn-01.bonus-tv.ru/kmir/mono.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="match-football1" tvg-logo="https://img.caribo.net/picons/ru/match-football-1.png" group-title="Спортивные" group-logo="https://img.caribo.net/picons/groups/4.png",Матч! Футбол 1 HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/match-football1hd/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="match-football1" tvg-logo="https://img.caribo.net/picons/ru/match-football-1.png" group-title="Спортивные" group-logo="https://img.caribo.net/picons/groups/4.png",Матч! Футбол 1
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/match-football1/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="match-football2" tvg-logo="https://img.caribo.net/picons/ru/match-football-2.png" group-title="Спортивные" group-logo="https://img.caribo.net/picons/groups/4.png",Матч! Футбол 2 HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/match-football2hd/video.m3u8
 
-#EXTINF:-1 tvg-id="belarus5" group-title="Спортивные", Беларусь 5 HD
-https://edge50.dc.beltelecom.by/ngtrk/smil:belarus5.smil/chunklist_b2660000_sleng.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="match-football2" tvg-logo="https://img.caribo.net/picons/ru/match-football-2.png" group-title="Спортивные" group-logo="https://img.caribo.net/picons/groups/4.png",Матч! Футбол 2
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/match-football2/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="match-football3" tvg-logo="https://img.caribo.net/picons/ru/match-football-3.png" group-title="Спортивные" group-logo="https://img.caribo.net/picons/groups/4.png",Матч! Футбол 3 HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/match-football3hd/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="match-football3" tvg-logo="https://img.caribo.net/picons/ru/match-football-3.png" group-title="Спортивные" group-logo="https://img.caribo.net/picons/groups/4.png",Матч! Футбол 3
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/match-football3/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="match-premier" tvg-logo="https://img.caribo.net/picons/ru/match-premiere.png" group-title="Спортивные" group-logo="https://img.caribo.net/picons/groups/4.png",Матч! Премьер HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/match-premierhd/video.m3u8
+
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="match-premier" tvg-logo="https://img.caribo.net/picons/ru/match-premiere.png" group-title="Спортивные" group-logo="https://img.caribo.net/picons/groups/4.png",Матч! Премьер
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/match-premier/video.m3u8
+#EXTINF:-1 catchup-days="1" timeshift="1" tvg-id="footbolny" tvg-logo="https://img.caribo.net/picons/upl/footbolny.png" group-title="Спортивные" group-logo="https://img.caribo.net/picons/groups/4.png",Мяч HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/footbolny/video.m3u8
+#EXTINF:-1 catchup-days="0" timeshift="0" tvg-id="football-ru" tvg-logo="https://img.caribo.net/picons/ru/futbol.png" group-title="Спортивные" group-logo="https://img.caribo.net/picons/groups/4.png",Футбол HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/football-ru/video.m3u8
+
+
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="match-boets" tvg-logo="https://img.caribo.net/picons/upl/match-boets-hd.png" group-title="Спортивные" group-logo="https://img.caribo.net/picons/groups/4.png",Матч! Боец HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/match-boets-hd/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="match-boets" tvg-logo="https://img.caribo.net/picons/ru/match-boec.png" group-title="Спортивные" group-logo="https://img.caribo.net/picons/groups/4.png",Матч! Боец
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/match-boets/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="ufc" tvg-logo="https://img.caribo.net/picons/ru/ufctv.png" group-title="Спортивные" group-logo="https://img.caribo.net/picons/groups/4.png",UDAR HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/ufc/video.m3u8
+
+#EXTINF:-1 catchup-days="1" timeshift="1" tvg-id="start" tvg-logo="https://img.caribo.net/picons/upl/4/start.png" group-title="Спортивные" group-logo="https://img.caribo.net/picons/groups/4.png",Старт
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/start/video.m3u8
+#EXTINF:-1 catchup-days="1" timeshift="1" tvg-id="start-triumfHD" tvg-logo="https://img.caribo.net/picons/upl/4/start-triumfHD.png" group-title="Спортивные" group-logo="https://img.caribo.net/picons/groups/4.png",Старт Триумф
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/start-triumfHD/video.m3u8
+
+#EXTINF:-1 tvg-id="start-triumf" tvg-logo="https://iptvx.one/picons/start-triumf.png" group-title="Спортивные",Старт Триумф HD
+https://bl.webcaster.pro/media/playlist/free_672d700f2f9510be660253786e4406fe_hd/33_85479982/1080p/4eaec8986e2012fb936478856fbf3b4b/4818731006.m3u8?live=15&ref=https://tvstart.ru/ru/pages/start-triumph/
 
 #EXTINF:-1 tvg-id="start-basket" tvg-logo="https://iptvx.one/picons/start-basket.png" group-title="Спортивные",Старт Баскет
 https://bl.webcaster.pro/media/playlist/free_621d169e5c631c638136df3cb136c5c9/33_68881676/1080p/b32eaae5fbf1d2b8211543566a1d9a78/4914392769.m3u8?
-#EXTINF:-1 tvg-id="start-triumf" tvg-logo="https://iptvx.one/picons/start-triumf.png" group-title="Спортивные",Старт Триумф HD
-https://bl.webcaster.pro/media/playlist/free_672d700f2f9510be660253786e4406fe_hd/33_85479982/1080p/4eaec8986e2012fb936478856fbf3b4b/4818731006.m3u8?live=15&ref=https://tvstart.ru/ru/pages/start-triumph/
-#EXTINF:-1 tvg-id="viasat-sport" tvg-logo="https://iptvx.one/picons/viasat-sport.png" group-title="Спортивные" ,Viju+ sport
-http://158.101.222.193:88/georgia_play.php?id=viasatsport
-#EXTINF:-1 tvg-id="okko-sport-2" tvg-logo="https://iptvx.one/picons/okko-sport-2.png" group-title="Спортивные" ,Окко.Спорт 2
-http://185.221.213.254:8080/Okko/tracks-v1a1/index.m3u8
-#EXTINF:-1 tvg-id="xokkejny" tvg-logo="https://iptvx.one/picons/xokkejny.png" group-title="Спортивные" ,Хоккей ТВ HD
-http://cdn-01.bonus-tv.ru/kmir/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 catchup-days="3" timeshift="3" tvg-id="osport" tvg-logo="https://img.caribo.net/picons/upl/4/osport.png" group-title="Спортивные" group-logo="https://img.caribo.net/picons/groups/4.png",OKKO Спорт
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/osport/video.m3u8
+#EXTINF:-1 catchup-days="3" timeshift="3" tvg-id="okfb" tvg-logo="https://img.caribo.net/picons/upl/4/okfb.png" group-title="Спортивные" group-logo="https://img.caribo.net/picons/groups/4.png",OKKO Футбол
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/okfb/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="ok_prime" tvg-logo="https://img.caribo.net/picons/upl/4/ok_prime.png" group-title="Спортивные" group-logo="https://img.caribo.net/picons/groups/4.png",OKKO Прайм Спорт
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/ok_prime/video.m3u8
+
+
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="kxl" tvg-logo="https://img.caribo.net/picons/upl/4/kxl.png" group-title="Спортивные" group-logo="https://img.caribo.net/picons/groups/4.png",KHL
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/kxl/video.m3u8
+#EXTINF:-1 catchup-days="3" timeshift="3" tvg-id="kxl-hd" tvg-logo="https://img.caribo.net/picons/upl/kxl-hd_50.png" group-title="Спортивные" group-logo="https://img.caribo.net/picons/groups/4.png",KHL Prime HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/kxl-hd/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="kxl-hd" tvg-logo="https://img.caribo.net/picons/upl/kxl-hd_50.png" group-title="Спортивные" group-logo="https://img.caribo.net/picons/groups/4.png",KHL Prime HD 50fps
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/kxl-hd_50/video.m3u8
+#EXTINF:-1 catchup-days="1" timeshift="1" tvg-id="xokkejny" tvg-logo="https://img.caribo.net/picons/upl/xokkejny.png" group-title="Спортивные" group-logo="https://img.caribo.net/picons/groups/4.png",Хоккей ТВ HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/xokkejny/video.m3u8
+
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="extreme-sports" tvg-logo="https://img.caribo.net/picons/ru/extremesports.ru.png" group-title="Спортивные" group-logo="https://img.caribo.net/picons/groups/4.png",Extreme Sport
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/extreme-sports/video.m3u8
+
 
 #EXTINF:-1 catchup="append" tvg-logo="http://kusa.k-itv.ru/wp-content/uploads/2016/08/sts2_love.jpg" catchup-days="3" catchup-source="?offset=-${offset}&utcstart=${timestamp}" group-title="Развлекательные",СТС Love
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36 OPR/98.0.0.0
@@ -589,89 +650,226 @@ https://cdn-01.bonus-tv.ru/tntmusic/playlist.m3u8
 https://hls-shansontv.cdnvideo.ru/shansontv/shansontv-sd.smil/playlist.m3u8
 
 
-
-http://a0925677.xsph.ru/hls/CH_SHANSONTV.m3u8
-#EXTINF:-1 tvg-id="sony-turbo" tvg-logo="https://iptvx.one/picons/sony-turbo.png" group-title="Кино и сериалы",.black
-http://158.101.222.193:88/georgia_play.php?id=black
-#EXTINF:-1 tvg-id="sony-scifi" tvg-logo="https://iptvx.one/picons/sony-scifi.png" group-title="Кино и сериалы" ,.sci-fi
-http://86.57.209.210/Sci-Fi/index.m3u8
-#EXTINF:-1 tvg-id="amedia1" tvg-logo="https://iptvx.one/picons/amedia1.png" group-title="Кино и сериалы" ,Amedia 1
-http://158.101.222.193:88/georgia_play.php?id=amedia
-#EXTINF:-1 tvg-id="amedia2" tvg-logo="https://iptvx.one/picons/amedia2.png" group-title="Кино и сериалы",Amedia 2
-http://158.101.222.193:88/georgia_play.php?id=amedia2
-#EXTINF:-1 tvg-id="amedia-hit" tvg-logo="https://iptvx.one/picons/amedia-hit.png" group-title="Кино и сериалы" ,Amedia Hit
-http://158.101.222.193:88/georgia_play.php?id=amediahit
-#EXTINF:-1 tvg-id="amedia-premium" tvg-logo="https://iptvx.one/picons/amedia-premium.png" group-title="Кино и сериалы" ,Amedia Premium HD
-http://45.145.32.13:20440/amedia_premium_hd/index.m3u8?token=test
-#EXTINF:-1 tvg-id="bollywood-hd" tvg-logo="https://iptvx.one/picons/bollywood-hd.png" group-title="Кино и сериалы" ,Bollywood HD
-http://45.145.32.13:20440/bollywood_hd/index.m3u8?token=test
-#EXTINF:-1 tvg-id="cinema-ru" tvg-logo="https://iptvx.one/picons/cinema-ru.png" group-title="Кино и сериалы" ,Cinema
-http://catchup.videoline.ru/cinema/playlist.m3u8
-#EXTINF:-1 tvg-id="flixsnip" tvg-logo="https://iptvx.one/picons/flixsnip.png" group-title="Кино и сериалы",FlixSnip
-http://45.145.32.13:20440/flixsnip/index.m3u8?token=test
-#EXTINF:-1 tvg-id="hollywood" tvg-logo="https://iptvx.one/picons/hollywood.png" group-title="Кино и сериалы" ,HollywooD
-https://stream8.cinerama.uz/1443/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="kino-24" tvg-logo="https://iptvx.one/picons/kino-24.png" group-title="Кино и сериалы",Kino 24
-http://sirius.greenhosting.ru/Kino24Ru/video.m3u8
-#EXTINF:-1 tvg-id="pro100" tvg-logo="https://iptvx.one/picons/pro100.png" group-title="Кино и сериалы",Pro100
-https://sirius.greenhosting.ru/Pro100tvRu/video.m3u8
-#EXTINF:-1 tvg-id="start-air" tvg-logo="https://iptvx.one/picons/start-air.png" group-title="Кино и сериалы" ,Start Air
-http://livetv.mylifeisgood.net.ru/channels/strwc.m3u8
-#EXTINF:-1 tvg-id="tv1000" tvg-logo="https://iptvx.one/picons/tv1000.png" group-title="Кино и сериалы" ,Viju TV1000
-http://176.118.197.125/viju-TV1000/index.m3u8
-#EXTINF:-1 tvg-id="tv1000-action" tvg-logo="https://iptvx.one/picons/tv1000-action.png" group-title="Кино и сериалы" ,Viju TV1000 Action
-http://80.77.52.3/streams/media/tv1000action_720x576/index.m3u8
-#EXTINF:-1 tvg-id="domkino" tvg-logo="https://iptvx.one/picons/domkino.png" group-title="Кино и сериалы" ,Дом Кино
-https://stream8.cinerama.uz/1054/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="evrokino" tvg-logo="https://iptvx.one/picons/eurokino.png" group-title="Кино и сериалы" ,Еврокино
-http://87.120.142.11:18000/STSLove
-#EXTINF:-1 tvg-id="illuzion-plus" tvg-logo="https://iptvx.one/picons/illuzion-plus.png" group-title="Кино и сериалы" ,Иллюзион+
-http://176.118.197.101/Illuzion+/index.m3u8
-#EXTINF:-1 tvg-id="kino-tv" tvg-logo="https://iptvx.one/picons/kino-tv.png" group-title="Кино и сериалы" ,Кино ТВ
-http://vod.tuva.ru/kinotv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="mir-seriala" tvg-logo="https://iptvx.one/picons/mir-seriala.png" group-title="Кино и сериалы" ,Мир Сериала
-http://31.148.48.15:80/Mir_Seriala/index.m3u8
-#EXTINF:-1 tvg-id="nst" tvg-logo="https://iptvx.one/picons/nst.png" group-title="Кино и сериалы" ,НСТ
-http://193.25.8.59:8000/nst
-#EXTINF:-1 tvg-id="ntv-serial" tvg-logo="https://iptvx.one/picons/ntv-serial.png" group-title="Кино и сериалы",НТВ Сериал
-https://cdn.ntv.ru/th_serial/playlist.m3u8
-#EXTINF:-1 tvg-id="ntv-xit" tvg-logo="https://iptvx.one/picons/ntv-xit.png" group-title="Кино и сериалы" ,НТВ Хит
-http://cdn2.ntv.ru/th_hit/playlist.m3u8
-#EXTINF:-1 tvg-id="patriot" tvg-logo="https://iptvx.one/picons/patriot.png" group-title="Кино и сериалы",Патриот
-http://catchup.videoline.ru/asvtv/index.m3u8
-#EXTINF:-1 tvg-id="pobeda" tvg-logo="https://iptvx.one/picons/pobeda.png" group-title="Кино и сериалы" ,Победа
-https://cdn4.skygo.mn/live/disk1/Pobeda/HLSv3-FTA/Pobeda.m3u8
-#EXTINF:-1 tvg-id="russky-illuzion" tvg-logo="https://iptvx.one/picons/russky-illuzion.png" group-title="Кино и сериалы" ,Русский Иллюзион
-http://158.101.222.193:88/georgia_play.php?id=rusilluzion
-#EXTINF:-1 tvg-id="russky-roman" tvg-logo="https://iptvx.one/picons/russky-roman.png" group-title="Кино и сериалы" ,Русский роман
-http://vod.tuva.ru/rusroman/index.m3u8
-#EXTINF:-1 tvg-id="telekafe" tvg-logo="https://iptvx.one/picons/telekafe.png" group-title="Кино и сериалы" ,Телекафе
-https://cdn4.skygo.mn/live/disk1/Telecafe/HLSv3-FTA/Telecafe.m3u8
-#EXTINF:-1 tvg-id="feniks-plus-kino" tvg-logo="https://iptvx.one/picons/feniks-plus-kino.png" group-title="Кино и сериалы" ,Феникс плюс кино
-http://158.101.222.193:88/georgia_play.php?id=fenikspluskino
-#EXTINF:-1 tvg-id="no_epg_cinema" tvg-logo="https://static.tildacdn.com/stor6561-3739-4839-b866-653865323964/89862824.png" group-title="Кинозалы" ,Alpha Cinema
-http://live.15plusmg.ru/memfs/b389173a-df4e-4171-8904-e249893e71eb.m3u8
-#EXTINF:-1 tvg-id="no_epg_cinema" tvg-logo="https://static.tildacdn.com/stor6561-3739-4839-b866-653865323964/89862824.png" group-title="Кинозалы" ,Alpha Moretime
-http://live.15plusmg.ru/memfs/3546fc09-2eba-459d-9a1f-9a2fc39e50bd.m3u8
-#EXTINF:-1 tvg-id="no_epg_cinema" tvg-logo="https://img.catcast.tv/uploads/04092021/logos/40672-61329195ca44d.jpg" group-title="Кинозалы" ,LAV-KINO
-https://fl1004.bozztv.com/ushba32/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="no_epg_cinema" group-title="Кинозалы" ,Retrovision
-https://fl1001.bozztv.com/ushba-rvision/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="no_epg_cinema" group-title="Кинозалы" ,Retrovision Classic
-https://fl1001.bozztv.com/ushba-rvisionclassic/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="no_epg_cinema" group-title="Кинозалы" ,Retrovision Motor
-http://fl1001.bozztv.com/ushba-rvisionmotor/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="no_epg_cinema" group-title="Кинозалы" ,Retrovision Movies
-https://fl1001.bozztv.com/ushba-rvisionmovies/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="no_epg_cinema" group-title="Кинозалы" ,Retrovision Кинопанорама
-https://fl1001.bozztv.com/ushba-rvisionkinopanorama/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="no_epg_cinema" tvg-logo="https://img.hhcdn.ru/employer-logo/446267.png" group-title="Кинозалы" ,Star Media
-https://fl1001.bozztv.com/ushba4/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="http://epg.one/img2/6005.png" group-title="Кинозалы" ,Видеокассета HD
-https://live20.bozztv.com/akamaissh101/ssh101/livevhs90e/playlist.m3u8
-#EXTINF:-1 tvg-id="no_epg_cinema" tvg-logo="https://adindex.ru/files2/photogallery/2020_11/photo2_286493_smotrim2.jpg.jpg" group-title="Кинозалы" ,Смотрим (Кино и сериалы)
-https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-01.smil/tracks-v5a1/mono.m3u8
-
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="MODO-ARMAGEDDON" tvg-logo="https://img.caribo.net/picons/upl/3/modo_armagedon.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",MÖDO Armageddon
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/modo_armagedon/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="MODO-SPACESHIP" tvg-logo="https://img.caribo.net/picons/upl/3/modo_spaceship.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",MÖDO Spaceship
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/modo_spaceship/video.m3u8
+#EXTINF:-1 catchup-days="4" timeshift="4" tvg-id="MODO-TOP-MOVIE" tvg-logo="https://img.caribo.net/picons/upl/3/modo_top_m.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",MÖDO Top Movies
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/modo_top_m/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="MODO-VILLAGE" tvg-logo="https://img.caribo.net/picons/upl/3/modo_village.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",MÖDO Village
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/modo_village/video.m3u8
+#EXTINF:-1 catchup-days="1" timeshift="1" tvg-id="SKYHIGHRINGSFHD" tvg-logo="https://img.caribo.net/picons/upl/ss_russian.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",SKY HIGH Ring S
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/sh_ring_s/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="mifologija-mm" tvg-logo="https://img.caribo.net/picons/upl/mifologija-hd-minimax.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",MM Мифология
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/mifologija-hd-minimax/video.m3u8
+#EXTINF:-1 catchup-days="0" timeshift="0" tvg-id="drama-mm" tvg-logo="https://img.caribo.net/picons/upl/drama-hd-minimax.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",MM Драма
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/drama-hd-minimax/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="love-mm" tvg-logo="https://img.caribo.net/picons/upl/mm_love.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",MM Love
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/mm_love/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="ussr-prikluchenija-mm" tvg-logo="https://img.caribo.net/picons/upl/ussr-prikluchenija-mm.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",MM U.S.S.R. Приключения
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/ussr-prikluchenija-mm/video.m3u8
+#EXTINF:-1 catchup-days="1" timeshift="1" tvg-id="svati-mm" tvg-logo="https://img.caribo.net/picons/upl/minimax-svati.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",MM Сваты
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/minimax-svati/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="cineman" tvg-logo="https://img.caribo.net/picons/upl/cineman.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",CineMan
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/cineman/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="cineman-top" tvg-logo="https://img.caribo.net/picons/upl/cinetop.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",CineMan Top
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/cinetop/video.m3u8
+#EXTINF:-1 catchup-days="1" timeshift="1" tvg-id="cineman-premium" tvg-logo="https://img.caribo.net/picons/upl/3/cinem_prem.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",CineMan Premium
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/cinem_prem/video.m3u8
+#EXTINF:-1 catchup-days="1" timeshift="1" tvg-id="cineman-marvel" tvg-logo="https://img.caribo.net/picons/upl/cinemarv.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",CineMan Marvel
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/cinemarv/video.m3u8
+#EXTINF:-1 catchup-days="1" timeshift="1" tvg-id="cineman-action" tvg-logo="https://img.caribo.net/picons/upl/cineaction.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",CineMan Action
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/cineaction/video.m3u8
+#EXTINF:-1 catchup-days="1" timeshift="1" tvg-id="cineman-comedy" tvg-logo="https://img.caribo.net/picons/upl/cinecomed.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",CineMan Комедия
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/cinecomed/video.m3u8
+#EXTINF:-1 catchup-days="1" timeshift="1" tvg-id="cineman-rukino" tvg-logo="https://img.caribo.net/picons/upl/cinerukino.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",CineMan РуКино
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/cinerukino/video.m3u8
+#EXTINF:-1 catchup-days="1" timeshift="1" tvg-id="LIBERTYDC" tvg-logo="https://img.caribo.net/picons/upl/lib_dc.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Liberty DC
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/lib_dc/video.m3u8
+#EXTINF:-1 catchup-days="1" timeshift="1" tvg-id="mag_prem" tvg-logo="https://img.caribo.net/picons/upl/3/mag_crist.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Magic Premiere
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/mag_prem/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="box_franchise" tvg-logo="https://img.caribo.net/picons/upl/3/box_franchise.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",BOX Franchise
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/box_franchise/video.m3u8
+#EXTINF:-1 catchup-days="0" timeshift="0" tvg-id="box_sitcom" tvg-logo="https://img.caribo.net/picons/upl/3/box_sitcom.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",BOX Sitcom
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/box_sitcom/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="tv1000" tvg-logo="https://img.caribo.net/picons/ru/tv1000.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",viju TV1000 HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/tv1000-hd/video.m3u8
+#EXTINF:-1 catchup-days="3" timeshift="3" tvg-id="tv1000" tvg-logo="https://img.caribo.net/picons/ru/tv1000.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",viju TV1000
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/tv1000/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="tv1000-action" tvg-logo="https://img.caribo.net/picons/ru/tv1000action.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",viju TV1000 Action HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/tv1000-action-hd/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="tv1000-action" tvg-logo="https://img.caribo.net/picons/ru/tv1000action.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",viju TV1000 Action
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/tv1000-action/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="tv1000-russkoe-kino" tvg-logo="https://img.caribo.net/picons/ru/tv1000ruskino.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",viju TV1000 Русское HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/tv1000-russkoe-kino-hd/video.m3u8
+#EXTINF:-1 catchup-days="3" timeshift="3" tvg-id="tv1000-russkoe-kino" tvg-logo="https://img.caribo.net/picons/ru/tv1000ruskino.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",viju TV1000 Русское
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/tv1000-russkoe-kino/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="viju-tv1000-novella" tvg-logo="https://img.caribo.net/picons/upl/3/viju_novella.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",viju TV1000 Новелла HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/viju_novella/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="viju-tv1000-romantica" tvg-logo="https://img.caribo.net/picons/upl/3/viju_romantica.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",viju TV1000 Romantica HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/viju_romantica/video.m3u8
+#EXTINF:-1 catchup-days="3" timeshift="3" tvg-id="vip-comedy" tvg-logo="https://img.caribo.net/picons/ru/vip-comedy.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",viju+ Comedy
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/vip-comedy/video.m3u8
+#EXTINF:-1 catchup-days="3" timeshift="3" tvg-id="vip-megahit" tvg-logo="https://img.caribo.net/picons/ru/vip-megahit.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",viju+ Megahit
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/vip-megahit/video.m3u8
+#EXTINF:-1 catchup-days="3" timeshift="3" tvg-id="vip-premiere" tvg-logo="https://img.caribo.net/picons/ru/vip-premiere.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",viju+ Premiere
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/vip-premiere/video.m3u8
+#EXTINF:-1 catchup-days="3" timeshift="3" tvg-id="vip-serial" tvg-logo="https://img.caribo.net/picons/ru/vip-serial.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",viju+ Serial HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/vip-serial/video.m3u8
+#EXTINF:-1 catchup-days="3" timeshift="3" tvg-id="kino-tv" tvg-logo="https://img.caribo.net/picons/upl/kino-tvhd.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Кино ТВ HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/kino-tvhd/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="kino-tv" tvg-logo="https://img.caribo.net/picons/ru/kino-tv.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Кино ТВ
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/kino-tv/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="ostrosiuzhetnoe-hd" tvg-logo="https://img.caribo.net/picons/ru/ostrosuzet.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Остросюжетное HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/ostrosiuzhetnoe-hd/video.m3u8
+#EXTINF:-1 catchup-days="3" timeshift="3" tvg-id="shokiruyushchee-hd" tvg-logo="https://img.caribo.net/picons/ru/shokiruyushchee.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Шокирующее
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/kinopokaz-hd1/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="premialnoe-hd" tvg-logo="https://img.caribo.net/picons/ru/kinopremiumhd.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Премиальное HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/kinopremium-hd/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="kriminalnoe-hd" tvg-logo="https://img.caribo.net/picons/upl/crymehd.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Криминальное HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/crymehd/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="komedijnoe-hd" tvg-logo="https://img.caribo.net/picons/ru/komediynoe.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Комедийное HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/kinopokaz-hd2/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="kamedi" tvg-logo="https://img.caribo.net/picons/ru/kamedi.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Камеди HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/kamediHD/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="blokbaster" tvg-logo="https://img.caribo.net/picons/ru/blokbaster.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Блокбастер HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/blokbasterHD/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="khit" tvg-logo="https://img.caribo.net/picons/ru/xit.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Хит HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/xitHD/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="trashtv" tvg-logo="https://img.caribo.net/picons/upl/trashHD.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Trash HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/trashHD/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="kinopokaz" tvg-logo="https://img.caribo.net/picons/ru/kinopokazHD.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Кинопоказ HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/kinopokazHD/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="pro-lyubov" tvg-logo="https://img.caribo.net/picons/ru/pro-lyubov.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Про любовь HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/pro-lyubovHD/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="illuzion-plus" tvg-logo="https://img.caribo.net/picons/ru/illuzion-plus.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Иллюзион+ HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/illuzion-plusHD/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="illuzion-plus" tvg-logo="https://img.caribo.net/picons/ru/illuzion-plus.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Иллюзион+
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/illuzion-plus/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="evrokino" tvg-logo="https://img.caribo.net/picons/ru/eurokino.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Еврокино HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/evrokinoHD/video.m3u8
+#EXTINF:-1 catchup-days="3" timeshift="3" tvg-id="evrokino" tvg-logo="https://img.caribo.net/picons/ru/eurokino.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Еврокино
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/evrokino/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="tvxxi" tvg-logo="https://img.caribo.net/picons/ru/tv21.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",ТВ XXI
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/tv21/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="hollywood-hd" tvg-logo="https://img.caribo.net/picons/upl/hollywood-hd.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Hollywood HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/hollywood-hd/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="hollywood" tvg-logo="https://img.caribo.net/picons/ru/hollywoodhd.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Hollywood
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/hollywood/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="cinema-ru" tvg-logo="https://img.caribo.net/picons/ru/cinema.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Cinema
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/cinema/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="kinosat" tvg-logo="https://img.caribo.net/picons/ru/kinosat.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Киносат
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/kinosat/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="sapfir" tvg-logo="https://img.caribo.net/picons/upl/sapfir.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Сапфир
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/sapfir/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="shot-tv" tvg-logo="https://img.caribo.net/picons/ru/shottv.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Shot TV
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/shot-tv/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="strashnoe-hd" tvg-logo="https://img.caribo.net/picons/ru/strashnoe-hd.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Страшное HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/strashnoe-hd/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="nst" tvg-logo="https://img.caribo.net/picons/ru/nst.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",НСТ
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/nst/video.m3u8
+#EXTINF:-1 catchup-days="3" timeshift="3" tvg-id="kinouzhas" tvg-logo="https://img.caribo.net/picons/ru/kinouzhas.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Киноужас HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/kinouzgasHD/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="kineko" tvg-logo="https://img.caribo.net/picons/upl/kinekoHD.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Кинеко HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/kinekoHD/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="fox" tvg-logo="https://img.caribo.net/picons/ru/fox.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",FX
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/fox/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="foxlife" tvg-logo="https://img.caribo.net/picons/ru/foxlife.ru.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",FX Life
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/foxlife/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="amedia1" tvg-logo="https://img.caribo.net/picons/ru/amedia1.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Amedia 1 HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/amedia1HD/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="amedia1" tvg-logo="https://img.caribo.net/picons/upl/amedia1.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Amedia 1
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/amedia1/video.m3u8
+#EXTINF:-1 catchup-days="1" timeshift="1" tvg-id="amedia2" tvg-logo="https://img.caribo.net/picons/ru/amedia2.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Amedia 2 HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/amedia2HD/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="amedia2" tvg-logo="https://img.caribo.net/picons/upl/amedia2.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Amedia 2
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/amedia2/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="amedia-hit" tvg-logo="https://img.caribo.net/picons/ru/amedia-hit-hd.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Amedia Hit HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/amedia-hitHD/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="amedia-hit" tvg-logo="https://img.caribo.net/picons/upl/amedia-hit.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Amedia Hit
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/amedia-hit/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="amedia-premium" tvg-logo="https://img.caribo.net/picons/ru/amedia-premium.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Amedia Premium HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/amedia-premium/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="amedia-premium" tvg-logo="https://img.caribo.net/picons/upl/amedia-premium-sd.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Amedia Premium
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/amedia-premium-sd/video.m3u8
+#EXTINF:-1 catchup-days="3" timeshift="3" tvg-id="vremia" tvg-logo="https://img.caribo.net/picons/upl/3/vremya.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Время
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/vremya/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="start-air" tvg-logo="https://img.caribo.net/picons/upl/startair.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Start Air
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/startair/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="start-world" tvg-logo="https://img.caribo.net/picons/upl/startworld.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Start World
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/startworld/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="star-family" tvg-logo="https://img.caribo.net/picons/ua/star_family.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Star Family HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/star_familyhd/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="sony-tv" tvg-logo="https://img.caribo.net/picons/ru/sony.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Red HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/sonyHD/video.m3u8
+#EXTINF:-1 catchup-days="0" timeshift="0" tvg-id="sony-tv" tvg-logo="https://img.caribo.net/picons/ru/sonyentertainment.ru.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Red
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/sony-enter/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="sony-turbo" tvg-logo="https://img.caribo.net/picons/ru/sony-turbo.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Black
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/sony-turbo/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="sony-scifi" tvg-logo="https://img.caribo.net/picons/ru/sony-scifi.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Sci-Fi
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/sony-scifi/video.m3u8
+#EXTINF:-1 catchup-days="3" timeshift="3" tvg-id="russky-bestseller" tvg-logo="https://img.caribo.net/picons/ru/rusbestseller.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Русский бестселлер
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/russky-bestseller/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="russky-detektiv" tvg-logo="https://img.caribo.net/picons/ru/rusdetektiv.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Русский детектив
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/russky-detektiv/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="russky-roman" tvg-logo="https://img.caribo.net/picons/ru/russky-roman.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Русский роман HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/russ_roman/video.m3u8
+#EXTINF:-1 catchup-days="3" timeshift="3" tvg-id="russky-roman" tvg-logo="https://img.caribo.net/picons/ru/russky-roman.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Русский роман
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/russky-roman/video.m3u8
+#EXTINF:-1 catchup-days="3" timeshift="3" tvg-id="russkaya-komedia" tvg-logo="https://img.caribo.net/picons/ru/ruskomed.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Русская комедия
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/russkaya-komedia/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="russky-illuzion" tvg-logo="https://img.caribo.net/picons/ru/rusiluzion.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Русский иллюзион HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/russky-illuzionHD/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="russky-illuzion" tvg-logo="https://img.caribo.net/picons/ru/rusiluzion.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Русский иллюзион
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/russky-illuzion/video.m3u8
+#EXTINF:-1 catchup-days="3" timeshift="3" tvg-id="domkino" tvg-logo="https://img.caribo.net/picons/ru/dom-kino.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Дом кино
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/domkino/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="domkino-premium" tvg-logo="https://img.caribo.net/picons/ru/dom-kino-premium.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Дом Кино Премиум HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/domkino-premium/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="mosfilm" tvg-logo="https://img.caribo.net/picons/upl/mosfilmHD.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Мосфильм. Золотая коллекция HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/mosfilmHD/video.m3u8
+#EXTINF:-1 catchup-days="1" timeshift="1" tvg-id="mosfilm" tvg-logo="https://img.caribo.net/picons/upl/mosfilm.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Мосфильм. Золотая коллекция
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/mosfilm/video.m3u8
+#EXTINF:-1 catchup-days="1" timeshift="1" tvg-id="denpobedy" tvg-logo="https://img.caribo.net/picons/upl/dayvik.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",День Победы HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/dayvik/video.m3u8
+#EXTINF:-1 catchup-days="3" timeshift="3" tvg-id="pobeda" tvg-logo="https://img.caribo.net/picons/ru/pobeda.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Победа
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/pobeda/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="patriot" tvg-logo="https://img.caribo.net/picons/upl/3/patr.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Патриот
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/patr/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="retro-tv" tvg-logo="https://img.caribo.net/picons/upl/retro.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Ретро
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/retro/video.m3u8
+#EXTINF:-1 catchup-days="0" timeshift="0" tvg-id="lubimoe-kino" tvg-logo="https://img.caribo.net/picons/ru/nashe-lubimoe-kino.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Любимое кино HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/nashe-lubimoe-kino/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="nashehd" tvg-logo="https://img.caribo.net/picons/ru/nashe-krutoe.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Наше крутое HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/nash-detektiv/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="nash-kinoroman" tvg-logo="https://img.caribo.net/picons/ru/nashkinoroman.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Душевное HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/nash-kinoroman/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="romantichnoe-hd" tvg-logo="https://img.caribo.net/picons/upl/3/romantich.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Романтичное HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/romantich/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="nash-kinopokaz" tvg-logo="https://img.caribo.net/picons/ru/nash-kinopokaz.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Наш Кинопоказ HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/nash-kinopokazHD/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="ntv-xit" tvg-logo="https://img.caribo.net/picons/ru/ntv-hit.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",НТВ Хит
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/ntvhit/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="ntv-serial" tvg-logo="https://img.caribo.net/picons/ru/ntv-serial.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",НТВ Сериал
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/ntv-serial/video.m3u8
+#EXTINF:-1 catchup-days="3" timeshift="3" tvg-id="mir-seriala" tvg-logo="https://img.caribo.net/picons/ru/mir-seriala.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Мир Сериала
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/mir-seriala/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="nashe-muzhskoe" tvg-logo="https://img.caribo.net/picons/ru/nashe-muzhskoe.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Наше мужское HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/nashe-muzhskoeHD/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="bolt-ru" tvg-logo="https://img.caribo.net/picons/ru/bolt.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Болт HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/bolthd/video.m3u8
+#EXTINF:-1 catchup-days="1" timeshift="1" tvg-id="plan-b" tvg-logo="https://img.caribo.net/picons/upl/planb.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Plan B HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/planb/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="dorama" tvg-logo="https://img.caribo.net/picons/ru/dorama.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Дорама HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/doramaHD/video.m3u8
+#EXTINF:-1 catchup-days="0" timeshift="0" tvg-id="bollywood-hd" tvg-logo="https://img.caribo.net/picons/upl/bollywood.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Bollywood HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/bollywood/video.m3u8
+#EXTINF:-1 catchup-days="1" timeshift="1" tvg-id="flixsnip" tvg-logo="https://img.caribo.net/picons/upl/3/fls.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",FlixSnip
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/fls/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="russky-ekstrim" tvg-logo="https://img.caribo.net/picons/ru/hdrex.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Rex HD
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/russky-ekstrim-hd/video.m3u8
+#EXTINF:-1 catchup-days="2" timeshift="2" tvg-id="russky-ekstrim" tvg-logo="https://img.caribo.net/picons/ru/sdrex.png" group-title="Кино и Сериалы" group-logo="https://img.caribo.net/picons/groups/3.png",Rex
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/russky-ekstrim/video.m3u8
 
 
 
@@ -876,14 +1074,11 @@ http://88.212.7.11/live/test_desire_hd_hevc/playlist.m3u8
 #EXTVLCOPT:http-user-agent=SmartTV
 http://88.212.7.11/live/test_brazzers_hd_hevc/playlist.m3u8
 
-#EXTINF:-1 group-title="Взрослые [18+]" audio-track="rus", Brazzers TV Europe
-http://45.145.32.13:20440/brazzers/index.m3u8?token=test
-
 #EXTINF:-1 tvg-id="dorcel" group-title="Взрослые [18+]", Dorcel TV HD
 #EXTVLCOPT:http-user-agent=SmartTV
 http://88.212.7.11/live/test_dorcel_hd_hevc/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Dusk" group-title="Взрослые [18+]", DUSK
+#EXTINF:-1 tvg-id="Dusk" tvg-id="no_epg_xxx" tvg-logo="https://is2-ssl.mzstatic.com/image/thumb/Purple113/v4/22/b1/b1/22b1b106-eea4-4ce7-7ed9-be765dd3a528/AppIcon-0-1x_U007emarketing-0-85-220-0-5.png/320x0w.jpg" group-title="Взрослые [18+]", DUSK
 #EXTVLCOPT:http-user-agent=SmartTV
 http://88.212.7.11/live/test_dusk_sd_hevc/playlist.m3u8
 
@@ -899,11 +1094,6 @@ http://88.212.7.11/live/test_erox_hd_hevc/playlist.m3u8
 #EXTVLCOPT:http-user-agent=SmartTV
 http://88.212.7.11/live/test_extasy_hd_hevc/playlist.m3u8
 
-#EXTINF:-1 group-title="Взрослые [18+]" audio-track="rus", Penthouse Gold HD
-http://185.98.209.11:81/penthouse1/index.m3u8?token=test
-
-#EXTINF:-1 group-title="Взрослые [18+]" audio-track="rus", Penthouse Reality TV HD
-http://185.98.209.11:81/penthouse2/index.m3u8?token=test
 
 #EXTINF:-1 tvg-id="babes-tv" group-title="Взрослые [18+]",Babes TV
 #EXTVLCOPT:http-user-agent=SmartTV
@@ -913,21 +1103,16 @@ http://88.212.7.11/live/test_basbes_hd_hevc/playlist.m3u8
 #EXTVLCOPT:http-user-agent=SmartTV
 http://88.212.7.11/live/test_leo_hd_hevc/playlist.m3u8
 
-#EXTINF:-1 tvg-logo="https://www.goiptv.top/upload/REALITY-KINGS-TV-LOGO.png" tvg-id="no_epg_xxx" group-title="Взрослые [18+]", Reality Kings TV
+#EXTINF:-1 tvg-logo="https://arm-forum.do.am/_nw/90/s89726958.jpg" tvg-id="no_epg_xxx" group-title="Взрослые [18+]", Reality Kings TV
 #EXTVLCOPT:http-user-agent=SmartTV
 http://88.212.7.11/live/test_realitykings_sd_hevc/playlist.m3u8
+
 
 #EXTINF:-1 tvg-id="no_epg_xxx" tvg-logo="https://s.rbk.ru/v1_companies_s3/media/trademarks/0737acd5-1854-4f3c-9521-2b9d82c4d54e.jpg" group-title="Взрослые [18+]", Porn Classic
 http://200.194.238.229:8383/live/pornclassic/playlist.m3u8
 
-#EXTINF:-1 group-title="Взрослые [18+]", XY Mix
-http://85.11.144.9:50999/101
-
 #EXTINF:-1  group-title="Взрослые [18+]",Private SD
 http://213.169.39.30:5036
-
-#EXTINF:-1 tvg-id="no_epg_xxx" tvg-logo="http://i123.fastpic.org/big/2024/0716/50/20497257390becd38ff0f6f5e282c550.png" group-title="Взрослые [18+]",Babestation
-http://sdn-global-live-streaming-packager-cache-3qsdn.akamaized.net/9528/9528_264_live.m3u8
 
 #EXTINF:-1 tvg-logo="http://i123.fastpic.org/big/2024/0716/50/20497257390becd38ff0f6f5e282c550.png" tvg-id="no_epg_xxx" group-title="Взрослые [18+]",Rough
 http://cdn.adultiptv.net/rough.m3u8
@@ -992,9 +1177,48 @@ http://cdn.adultiptv.net/lesbian.m3u8
 #EXTINF:-1 tvg-logo="http://i123.fastpic.org/big/2024/0716/50/20497257390becd38ff0f6f5e282c550.png" tvg-id="no_epg_xxx" group-title="Взрослые [18+]",Cuckold
 http://live.redtraffic.xyz/cuckold
 
-#EXTINF:-1 tvg-logo="http://i123.fastpic.org/big/2024/0716/50/20497257390becd38ff0f6f5e282c550.png" tvg-id="no_epg_xxx" group-title="Взрослые [18+]",Blowjob
-http://cdn.adultiptv.net/blowjob.m3u8
 
 
-#EXTINF:-1 tvg-logo="http://i123.fastpic.org/big/2024/0716/50/20497257390becd38ff0f6f5e282c550.png" tvg-id="no_epg_xxx" group-title="Взрослые [18+]",Lesbian
-http://cdn.adultiptv.net/lesbian.m3u8
+#EXTINF:-1 tvg-id="newsensations" tvg-logo="https://img.caribo.net/picons/upl/13/el_cl.png" group-title="Взрослые [18+]" group-logo="https://img.caribo.net/picons/groups/13.png",NewSensations
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/el_cl/video.m3u8
+
+#EXTINF:-1 tvg-id="el_bs" tvg-logo="https://img.caribo.net/picons/upl/13/el_bs.png" group-title="Взрослые [18+]" group-logo="https://img.caribo.net/picons/groups/13.png",EroLuxe BabySitter
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/el_bs/video.m3u8
+#EXTINF:-1 tvg-id="el_taxi" tvg-logo="https://img.caribo.net/picons/upl/13/el_taxi.png" group-title="Взрослые [18+]" group-logo="https://img.caribo.net/picons/groups/13.png",EroLuxe Fake Taxi
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/el_taxi/video.m3u8
+#EXTINF:-1 tvg-id="el_pagent" tvg-logo="https://img.caribo.net/picons/upl/13/el_pagent.png" group-title="Взрослые [18+]" group-logo="https://img.caribo.net/picons/groups/13.png",EroLuxe Public Agent
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/el_pagent/video.m3u8
+#EXTINF:-1 tvg-id="el_bc" tvg-logo="https://img.caribo.net/picons/upl/13/el_bc.png" group-title="Взрослые [18+]" group-logo="https://img.caribo.net/picons/groups/13.png",EroLuxe Big Cock
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/el_bc/video.m3u8
+#EXTINF:-1 tvg-id="el_scgl" tvg-logo="https://img.caribo.net/picons/upl/13/el_scgl.png" group-title="Взрослые [18+]" group-logo="https://img.caribo.net/picons/groups/13.png",EroLuxe Schoolgirl
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/el_scgl/video.m3u8
+#EXTINF:-1 tvg-id="el_cream" tvg-logo="https://img.caribo.net/picons/upl/13/el_cream.png" group-title="Взрослые [18+]" group-logo="https://img.caribo.net/picons/groups/13.png",EroLuxe Creampie
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/el_cream/video.m3u8
+#EXTINF:-1 tvg-id="el_gba" tvg-logo="https://img.caribo.net/picons/upl/13/el_gba.png" group-title="Взрослые [18+]" group-logo="https://img.caribo.net/picons/groups/13.png",EroLuxe GangBang
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/el_gba/video.m3u8
+#EXTINF:-1 tvg-id="el_as" tvg-logo="https://img.caribo.net/picons/upl/13/el_as.png" group-title="Взрослые [18+]" group-logo="https://img.caribo.net/picons/groups/13.png",EroLuxe Asian
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/el_as/video.m3u8
+#EXTINF:-1 tvg-id="el_rh" tvg-logo="https://img.caribo.net/picons/upl/13/el_rh.png" group-title="Взрослые [18+]" group-logo="https://img.caribo.net/picons/groups/13.png",EroLuxe RedHeads
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/el_rh/video.m3u8
+#EXTINF:-1 tvg-id="el_bdsm" tvg-logo="https://img.caribo.net/picons/upl/13/el_bdsm.png" group-title="Взрослые [18+]" group-logo="https://img.caribo.net/picons/groups/13.png",EroLuxe B.D.S.M.
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/el_bdsm/video.m3u8
+#EXTINF:-1 tvg-id="el_brun" tvg-logo="https://img.caribo.net/picons/upl/13/el_brun.png" group-title="Взрослые [18+]" group-logo="https://img.caribo.net/picons/groups/13.png",EroLuxe Brunette
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/el_brun/video.m3u8
+#EXTINF:-1 tvg-id="el_pov" tvg-logo="https://img.caribo.net/picons/upl/13/el_pov.png" group-title="Взрослые [18+]" group-logo="https://img.caribo.net/picons/groups/13.png",EroLuxe P.O.V.
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/el_pov/video.m3u8
+#EXTINF:-1 tvg-id="el_ffet" tvg-logo="https://img.caribo.net/picons/upl/13/el_ffet.png" group-title="Взрослые [18+]" group-logo="https://img.caribo.net/picons/groups/13.png",EroLuxe Foot Fetish
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/el_ffet/video.m3u8
+#EXTINF:-1 tvg-id="el_fist" tvg-logo="https://img.caribo.net/picons/upl/13/el_fist.png" group-title="Взрослые [18+]" group-logo="https://img.caribo.net/picons/groups/13.png",EroLuxe Fisting
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/el_fist/video.m3u8
+#EXTINF:-1 tvg-id="el_par" tvg-logo="https://img.caribo.net/picons/upl/13/el_par.png" group-title="Взрослые [18+]" group-logo="https://img.caribo.net/picons/groups/13.png",EroLuxe Parody
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/el_par/video.m3u8
+#EXTINF:-1 tvg-logo="https://img.caribo.net/picons/upl/xxxclub.png" group-title="Взрослые [18+]" group-logo="https://img.caribo.net/picons/groups/13.png",SexyChannel 1
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/xxxclub/video.m3u8
+#EXTINF:-1 tvg-logo="https://img.caribo.net/picons/upl/xxx2club.png" group-title="Взрослые [18+]" group-logo="https://img.caribo.net/picons/groups/13.png",SexyChannel 2
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/xxx2club/video.m3u8
+#EXTINF:-1 tvg-logo="https://img.caribo.net/picons/upl/ruxxxclub.png" group-title="Взрослые [18+]" group-logo="https://img.caribo.net/picons/groups/13.png",SexyChannel 3
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/ruxxxclub/video.m3u8
+#EXTINF:-1 tvg-logo="https://img.caribo.net/picons/upl/ruxxx2club.png" group-title="Взрослые [18+]" group-logo="https://img.caribo.net/picons/groups/13.png",SexyChannel 4
+https://pr.gazoni1.com/live/s.307813.4a779a7a04bfd7155b6321942817fecc0/ruxxx2club/video.m3u8
+
+
